@@ -4,10 +4,14 @@
 
 Cuatro plantas enterradas en el terreno de Chernarus. Las dos aberturas miden 7,5 m de lado. El emplazamiento y sus alturas están definidos para Koman.
 
+La carpeta `Extras` del mod está junto a `Addons` y `Keys`. Encontrarás las tres plantillas XML en `Extras/Koman`.
+
+[Mapa de ubicación](Ubicacion-ES.jpg) · [Plano de botín](Loot-plan.png) · [English guide](README.md)
+
 ## Instalación
 
 1. Guarda una copia de la misión y la persistencia. Deja la zona libre de jugadores, vehículos y bases. Revisa si otro mod cambia el terreno, coloca objetos o define zonas subterráneas en esas coordenadas.
-2. Carga la misma versión en cliente y servidor mediante `-mod`. Si tu carpeta se llama `@Refugio971`, añade ese nombre a la lista existente. Conserva juntos los tres PBO. Evita duplicarlos si ya cargas FrontChernarus u otra edición del refugio.
+2. Carga la misma versión en cliente y servidor mediante `-mod`. Si tu carpeta se llama `@Bunker971`, añade ese nombre a la lista existente. Conserva juntos los tres PBO. Evita duplicarlos si ya cargas FrontChernarus u otra edición del refugio.
 3. Copia la clave pública `Return0.bikey` en la carpeta `keys` del servidor solo si confías en esa firma. Otros mods de La Frontera utilizan la misma clave. Comprueba cualquier fichero del mismo nombre antes de reemplazarlo.
 4. Arranca en una copia de pruebas de ChernarusPlus. El sitio se coloca solo. No necesita cambiar el WRP, editar init.c, lanzar un segundo generador ni añadir zonas de oscuridad a la misión.
 5. Busca `[LFB971] holes a=1 b=1 middle=0 control=0`, `mounted=1` y `Spawner finished` en el registro de scripts del servidor. Si ves `placement aborted`, comprueba el mapa, los PBO y los conflictos de terreno. Revisa las bocas y las cuatro plantas en el juego.
@@ -42,7 +46,7 @@ El primer punto de la planta 01 tiene en el XML `-2.50 0.03 11.35` y su centro e
 
 ### Preparar las copias con Python 3.10 o posterior
 
-Desde la carpeta del script, indica la misión y una carpeta de salida **nueva y fuera de la misión**.
+Desde la carpeta `Extras`, indica la misión y una carpeta de salida **nueva y fuera de la misión**.
 
 ```powershell
 python merge.py "D:\Server\mpmissions\dayzOffline.chernarusplus" "D:\Preparacion\Koman"

@@ -4,6 +4,6 @@ Puedes pasar a unos pasos de la entrada sin verla. La escalera arranca a ras del
 Lleva luz y una PunchedCard de DayZ. Al usarla se queda en estado Ruined y el portón permanece abierto diez minutos. Un derrumbe corta la escalera principal. Busca la ventilación en la planta de mando y, cuando llegues a la armería, fíjate en cómo volver arriba.
 
 [b]Para administradores[/b]
-Carga el mod en cliente y servidor. El refugio se coloca automáticamente en Koman. En ServerFiles tienes la guía, el plano, 31 posiciones opcionales de botín y un ejemplo independiente para repartir tarjetas en comisarías. Si ya llevas estos tres PBO en FrontChernarus, carga una sola copia.
+Carga el mod en cliente y servidor. El refugio se coloca automáticamente en Koman. En la carpeta Extras tienes la guía, el mapa de ubicación, el plano, 31 posiciones opcionales de botín y un ejemplo independiente para repartir tarjetas en comisarías. Si ya llevas estos tres PBO en FrontChernarus, carga una sola copia.
 
 Creado por La Frontera para la comunidad de DayZ.

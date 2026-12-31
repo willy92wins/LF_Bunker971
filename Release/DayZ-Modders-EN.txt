@@ -1,7 +1,7 @@
-**Refugio 971 · A four-level bunker under Koman**
+**Bunker 971 · Four floors beneath Koman**
 
-We built this for our La Frontera server and wanted other ChernarusPlus owners to be able to run it too. You can walk right past the entrance. Two cuts in the terrain take the stairs and the escape shaft through the forest floor. All four levels sit underground, with no rock cover needed.
+We built Bunker 971 for our La Frontera server and wanted other ChernarusPlus owners to be able to run it too. Both the entrance and escape shaft pass through openings in the terrain. All four floors sit underground, so there’s no need to hide the structure under rocks.
 
-The 48-second clip shows the single-use PunchedCard, the same corridor with and without night vision, and the detour around the collapsed stairs. The site places itself. We’ve included a floor plan, 31 optional CE loot positions and a card spawn example in ServerFiles.
+The 48-second clip shows the single-use PunchedCard, the same corridor with and without night vision, and the detour around the collapsed stairs. The bunker places itself. The Extras folder includes the location map, floor plan, 31 optional CE loot positions and a card spawn example.
 
 If you try it on your server, we’d love to hear how you balance access to the cards.

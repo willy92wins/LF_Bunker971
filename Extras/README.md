@@ -1,13 +1,17 @@
-# Refugio 971 · Server files
+# Bunker 971 · Server files
 
 **Koman, ChernarusPlus · R4**
 
 Four playable floors beneath the existing terrain. Two 7.5 m terrain openings connect the entrance and the escape shaft to the surface. The location is fixed.
 
+The optional files are in the mod’s `Extras` folder next to `Addons` and `Keys`. The three XML templates are in `Extras/Koman`.
+
+[Location map](Location-EN.jpg) · [Loot plan](Loot-plan.png) · [Guía en español](LEEME.md)
+
 ## Start with the building
 
 1. Back up your mission and persistence. Clear players, bases and vehicles from the footprint. Check for custom objects, terrain edits or underground zones nearby.
-2. Load the mod on both client and server using `-mod`. For a local copy named `@Refugio971`, append `@Refugio971` to your existing mod list. Keep the three PBOs together. Never mount a second copy from FrontChernarus or another version of 971.
+2. Load the mod on both client and server using `-mod`. For a local copy named `@Bunker971`, append `@Bunker971` to your existing mod list. Keep the three PBOs together. Never mount a second copy from FrontChernarus or another version of 971.
 3. Put the supplied public `Return0.bikey` in the server's `keys` directory if you trust that signing authority. Check an existing key with the same name before replacing it. The signature key is shared with other La Frontera releases.
 4. Start a test mission on ChernarusPlus. The two cuts and eight objects load automatically. The base site requires no WRP edits, extra spawner, init.c changes or trigger JSON.
 5. Look for `[LFB971] holes a=1 b=1 middle=0 control=0`, `mounted=1` and `Spawner finished` in the server script log. An abort message means the site was skipped. Check both openings and the actual buildings in game.
@@ -42,7 +46,7 @@ Point 01-01 uses `-2.50 0.03 11.35` in the XML. Its world centre is `1746.25 286
 
 ### Automatic merge on a workstation
 
-Use Python 3.10+ from the folder containing `merge.py`. Supply your existing mission and a **new folder outside it**. The script creates copies containing the original data plus the new groups. It never writes to the original mission.
+Use Python 3.10+ from `Extras`. Supply your existing mission and a **new folder outside it**. The script creates copies containing the original data plus the new groups. It never writes to the original mission.
 
 ```powershell
 python merge.py "D:\Server\mpmissions\dayzOffline.chernarusplus" "D:\Staging\Koman"

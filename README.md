@@ -22,14 +22,17 @@ En `LEEME.md`, donde dice que el conducto está «tras los servidores», ahora h
 
 ## Publicar y usar la R4
 
+En inglés, el mod se llama **Bunker 971**. En español se presenta como **Refugio 971**. La carpeta de distribución es `@Bunker971`.
+
 El mod autónomo se carga en cliente y servidor. Usa ChernarusPlus y pon una sola copia de los tres PBO. Si ya están en FrontChernarus no añadas otra. Los ficheros de misión son opcionales.
 
-- [Guía del administrador](ServerFiles/LEEME.md) · [Server owner guide](ServerFiles/README.md)
-- [Plano del botín](ServerFiles/Loot-plan.png) · [31 posiciones locales y de mundo](ServerFiles/Loot.csv) · [XML de Koman](ServerFiles/Koman)
-- [Tráiler corto](Release/Refugio971-720p.mp4) · [Portada](Release/Workshop.jpg) · [Seis capturas](Release/Screenshots)
+- [Guía del administrador](Extras/LEEME.md) · [Server owner guide](Extras/README.md)
+- [Mapa de ubicación EN](Extras/Location-EN.jpg) · [Mapa de ubicación ES](Extras/Ubicacion-ES.jpg)
+- [Plano del botín](Extras/Loot-plan.png) · [31 posiciones locales y de mundo](Extras/Loot.csv) · [XML de Koman](Extras/Koman)
+- [Tráiler corto](Release/Bunker971-720p.mp4) · [Portada EN](Release/Workshop-EN.jpg) · [Portada ES](Release/Workshop.jpg) · [Seis capturas](Release/Screenshots)
 - [Workshop, EN](Release/Workshop-EN.txt) · [Workshop, ES](Release/Workshop-ES.txt) · [DayZ Modders, EN](Release/DayZ-Modders-EN.txt) · [DayZ Modders, ES](Release/DayZ-Modders-ES.txt)
 
-Para montar la carpeta de Workshop, copia los tres PBO de la R4 y sus firmas en `Addons/`, la clave pública correspondiente en `Keys/`, [mod.cpp](Release/mod.cpp) en la raíz y [ServerFiles](ServerFiles) completo al lado. El resto de `Release/` es material de difusión y control. Comprueba los PBO con [las huellas de la R4](Release/SHA256-R4.txt). La tabla `SHA256SUMS.txt` de la raíz identifica la R3 que usa la compilación.
+Para montar la carpeta de Workshop, copia los tres PBO de la R4 y sus firmas en `Addons/`, la clave pública correspondiente en `Keys/`, [mod.cpp](Release/mod.cpp) en la raíz y la carpeta [Extras](Extras) junto a `Addons/` y `Keys/`. El resto de `Release/` es material de difusión y control. Comprueba los PBO con [las huellas de la R4](Release/SHA256-R4.txt). La tabla `SHA256SUMS.txt` de la raíz identifica la R3 que usa la compilación.
 
 El servidor crea el complejo tras verificar dos aberturas en el terreno. Los cuatro niveles quedan a 4,8, 9, 13,2 y 17,4 metros bajo la cota de referencia. Los márgenes usan materiales de Chernarus. La ubicación está fijada en Koman.
 

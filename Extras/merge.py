@@ -1,4 +1,4 @@
-"""Create new, merged Central Economy XML files for Refugio 971."""
+"""Create new, merged Central Economy XML files for Bunker 971."""
 import argparse
 import re
 import sys
@@ -29,7 +29,7 @@ def merge(source, patch, root_name, tag, expected):
     if len(endings) != 1:
         raise ValueError(f"Expected one explicit closing tag in {source.name}")
     nl = b"\r\n" if b"\r\n" in original else b"\n"
-    section = [b"    <!-- Refugio 971 Koman R4 -->"]
+    section = [b"    <!-- Bunker 971 Koman R4 -->"]
     for entry in items:
         entry.tail = None
         section.append(b"    " + ET.tostring(entry, encoding="utf-8").replace(b"\n", nl))
