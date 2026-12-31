@@ -1,0 +1,38 @@
+# Refugio 971 (búnker de Koman)
+
+Fuentes del búnker de cuatro plantas que va en FrontChernarus: `LF_Bunker971`, `LF971_Koman` y `LF971_Interior`.
+
+- **R3** (primer commit): versión original de Astra. Su documentación sigue en `LEEME.md` y `EDICION.md`.
+- **R4** (segundo commit): lo que hay ahora. Solo cambia `LF_Bunker971`.
+
+## Qué cambia en la R4
+
+| Planta | Colocaciones vanilla | Cambios |
+|---|---:|---|
+| 01 | 79 | Fuera el arco de escáner y los tornos; sacos terreros, mapa y tablones en lugar de pantallas |
+| 02 | 79 | Equipos de radar en lugar de los servidores, dos mesas de mando en lugar de la mesa iluminada, mapas y tablones |
+| 03 | 92 | Láminas de anatomía en lugar de pantallas, un monitor clínico en lugar de las consolas |
+| 04 | 52 | Fuera los tres expositores de armas; obuses en palés y cajas de munición |
+
+Los cuadros eléctricos y las radios son vanilla. La textura `contact971_as.paa` está horneada de nuevo en las zonas que cambian. Entradas, caseta, configuración y scripts son los de la R3.
+
+En `LEEME.md`, donde dice que el conducto está «tras los servidores», ahora hay equipos de radar.
+
+`LF_Bunker971.pbo` de la R4, sin firmar: SHA-256 `9dccaa65c4f176c67eeb5f21415ccf2e5d29125a07836ee1c232affad3a9d1a0`.
+
+## Compilar
+
+Pasos y requisitos en `EDICION.md`. **El repositorio no basta por sí solo:** la receta saca las dos bocas binarizadas y los materiales compartidos del PBO de la R3. Hay que poner la carpeta `@Refugio971_Koman` de la R3 junto a `Fuente_Koman`. Las huellas de sus tres PBO están en `SHA256SUMS.txt`.
+
+Tampoco están aquí, a propósito:
+
+- los PBO, las firmas y las claves;
+- la escena `Refugio971_Koman_R3.blend` (159 MB, por encima del límite de GitHub).
+
+## `herramientas_R4`
+
+Los scripts con los que se hizo la R4, tal cual, con rutas fijas a `E:\Refugio971_R4`. Sirven de referencia: `layout.py` tiene la tabla de piezas añadidas, `edit.py` quita las piezas antiguas de los modelos, `aobake.py` y `aomerge.py` hornean las sombras, y `chk.py` busca solapes.
+
+## Estado
+
+Probado en el juego el 30-12-2026 en un servidor local: carga, se coloca, se ve en las cuatro plantas y las colisiones nuevas funcionan. Sin probar: el recorrido completo a pie y junto al resto del pack.
