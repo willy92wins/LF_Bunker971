@@ -1,0 +1,7 @@
+**Refugio 971 · Cuatro plantas bajo el bosque de Koman**
+
+Lo hicimos para La Frontera y queremos que cualquier administrador de ChernarusPlus pueda montarlo en su servidor. Es fácil pasar de largo. Abrimos dos huecos en el terreno para la entrada y el pozo de salida. Las cuatro plantas quedan bajo tierra, sin tener que cubrir el edificio con rocas.
+
+En 48 segundos se ven la PunchedCard de un solo uso, el mismo pasillo con y sin visión nocturna y el desvío que obliga a tomar el derrumbe. El refugio se coloca solo. En ServerFiles incluimos un plano, 31 posiciones opcionales de botín y un ejemplo para repartir las tarjetas.
+
+Si lo probáis, contadnos cómo habéis ajustado la disponibilidad de las tarjetas.

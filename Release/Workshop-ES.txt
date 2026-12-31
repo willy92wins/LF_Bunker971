@@ -1,0 +1,9 @@
+[h1]Refugio 971 | Koman, ChernarusPlus[/h1]
+Puedes pasar a unos pasos de la entrada sin verla. La escalera arranca a ras del bosque de Koman. Dos aberturas en el propio terreno dan acceso a cuatro plantas subterráneas. La armería queda a 17,4 metros de profundidad.
+
+Lleva luz y una PunchedCard de DayZ. Al usarla se queda en estado Ruined y el portón permanece abierto diez minutos. Un derrumbe corta la escalera principal. Busca la ventilación en la planta de mando y, cuando llegues a la armería, fíjate en cómo volver arriba.
+
+[b]Para administradores[/b]
+Carga el mod en cliente y servidor. El refugio se coloca automáticamente en Koman. En ServerFiles tienes la guía, el plano, 31 posiciones opcionales de botín y un ejemplo independiente para repartir tarjetas en comisarías. Si ya llevas estos tres PBO en FrontChernarus, carga una sola copia.
+
+Creado por La Frontera para la comunidad de DayZ.

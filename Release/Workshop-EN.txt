@@ -1,0 +1,9 @@
+[h1]Refugio 971 | Koman, ChernarusPlus[/h1]
+Walk through the woods near Koman and you can miss the entrance by a few steps. The stairs sit flush with the forest floor. Two openings in the terrain connect four underground levels to the surface, with the armoury 17.4 metres down.
+
+Bring a light and a vanilla PunchedCard. A successful scan leaves it Ruined and opens the blast door for ten minutes. A collapsed stairwell cuts the route in two. Find the ventilation duct on the command floor and look for the way back up from the armoury.
+
+[b]For server owners[/b]
+Load the mod on both client and server. The site places itself at Koman. ServerFiles includes a setup guide, a floor plan, 31 optional loot positions and a separate example for spawning cards at police locations. If you already run these three PBOs in FrontChernarus, load only one copy.
+
+Built by La Frontera for the DayZ community.

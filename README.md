@@ -20,6 +20,19 @@ En `LEEME.md`, donde dice que el conducto está «tras los servidores», ahora h
 
 `LF_Bunker971.pbo` de la R4, sin firmar: SHA-256 `9dccaa65c4f176c67eeb5f21415ccf2e5d29125a07836ee1c232affad3a9d1a0`.
 
+## Publicar y usar la R4
+
+El mod autónomo se carga en cliente y servidor. Usa ChernarusPlus y pon una sola copia de los tres PBO. Si ya están en FrontChernarus no añadas otra. Los ficheros de misión son opcionales.
+
+- [Guía del administrador](ServerFiles/LEEME.md) · [Server owner guide](ServerFiles/README.md)
+- [Plano del botín](ServerFiles/Loot-plan.png) · [31 posiciones locales y de mundo](ServerFiles/Loot.csv) · [XML de Koman](ServerFiles/Koman)
+- [Tráiler corto](Release/Refugio971-720p.mp4) · [Portada](Release/Workshop.jpg) · [Seis capturas](Release/Screenshots)
+- [Workshop, EN](Release/Workshop-EN.txt) · [Workshop, ES](Release/Workshop-ES.txt) · [DayZ Modders, EN](Release/DayZ-Modders-EN.txt) · [DayZ Modders, ES](Release/DayZ-Modders-ES.txt)
+
+Para montar la carpeta de Workshop, copia los tres PBO de la R4 y sus firmas en `Addons/`, la clave pública correspondiente en `Keys/`, [mod.cpp](Release/mod.cpp) en la raíz y [ServerFiles](ServerFiles) completo al lado. El resto de `Release/` es material de difusión y control. Comprueba los PBO con [las huellas de la R4](Release/SHA256-R4.txt). La tabla `SHA256SUMS.txt` de la raíz identifica la R3 que usa la compilación.
+
+El servidor crea el complejo tras verificar dos aberturas en el terreno. Los cuatro niveles quedan a 4,8, 9, 13,2 y 17,4 metros bajo la cota de referencia. Los márgenes usan materiales de Chernarus. La ubicación está fijada en Koman.
+
 ## Compilar
 
 Pasos y requisitos en `EDICION.md`. **El repositorio no basta por sí solo:** la receta saca las dos bocas binarizadas y los materiales compartidos del PBO de la R3. Hay que poner la carpeta `@Refugio971_Koman` de la R3 junto a `Fuente_Koman`. Las huellas de sus tres PBO están en `SHA256SUMS.txt`.
