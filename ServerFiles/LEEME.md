@@ -32,6 +32,14 @@ Los muebles son decorativos. La plantilla ofrece **31 posiciones posibles y un m
 
 [Plano de posiciones](Loot-plan.png) · [Coordenadas locales y del mundo](Loot.csv). El punto 03-02 es el segundo de la planta 03. El orden es X, Y, Z y la altura es Y. Para cambiar el reparto, modifica los XML. El CSV y el plano son referencias.
 
+**Al editar posiciones**, usa las columnas de la tabla correspondientes a cada sistema. La planta está girada en Koman.
+
+- `local_x/y/z` son las coordenadas del modelo que ves en el plano.
+- `world_x/y/z` son las coordenadas reales del mapa, útiles para inspeccionar el punto.
+- `ce_x/y/z` son las tres cifras que van en el atributo `pos` de cada `point` en mapgroupproto.xml. Para este emplazamiento equivalen a Z local, Y local y el negativo de X local. Mantén la orientación exportada de mapgrouppos.xml.
+
+El primer punto de la planta 01 tiene en el XML `-2.50 0.03 11.35` y su centro en el mundo es `1746.25 286.218 7458.65`. Un objeto puede quedar ligeramente desplazado dentro de su radio.
+
 ### Preparar las copias con Python 3.10 o posterior
 
 Desde la carpeta del script, indica la misión y una carpeta de salida **nueva y fuera de la misión**.

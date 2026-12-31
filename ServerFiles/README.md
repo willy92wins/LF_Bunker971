@@ -32,6 +32,14 @@ A successful scan ruins the card in hand. The blast door stays open for 10 minut
 
 See [Loot-plan.png](Loot-plan.png) for point numbers and [Loot.csv](Loot.csv) for local and world coordinates in metres (X, Y up, Z). Match 03-02 to the second point in the group for level 03. Edit the XML templates to change placement or caps. The CSV and plan are for reference.
 
+**When editing the points**, use the matching coordinates from the CSV. The model is rotated at Koman.
+
+- `local_x/y/z` refer to the model and the plan.
+- `world_x/y/z` give the map coordinates for inspecting the site.
+- `ce_x/y/z` are the three numbers for each `point`'s `pos` in mapgroupproto.xml. At this site they match local Z, local Y and negative local X, in that order. Keep the exported orientation in mapgrouppos.xml.
+
+Point 01-01 uses `-2.50 0.03 11.35` in the XML. Its world centre is `1746.25 286.218 7458.65`. Actual items can land slightly off centre within the point radius.
+
 ### Automatic merge on a workstation
 
 Use Python 3.10+ from the folder containing `merge.py`. Supply your existing mission and a **new folder outside it**. The script creates copies containing the original data plus the new groups. It never writes to the original mission.
