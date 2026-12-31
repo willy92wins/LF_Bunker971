@@ -1,0 +1,9 @@
+ambient[]={0.895,1.173,0.835,1};
+diffuse[]={0.895,1.173,0.835,1};
+forcedDiffuse[]={0,0,0,0};
+emmisive[]={0,0,0,1};
+specular[]={0,0,0,1};
+specularPower=1;
+renderFlags[]={"AlphaTest32"};
+PixelShaderID="Normal";
+VertexShaderID="Basic";

@@ -1,0 +1,8 @@
+build/
+@*/
+*.pbo
+*.bisign
+*.biprivatekey
+*.blend
+*.blend1
+__pycache__/
