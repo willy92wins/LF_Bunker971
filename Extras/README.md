@@ -1,6 +1,6 @@
 # Bunker 971 · Server files
 
-**Koman, ChernarusPlus · R4**
+**Koman, ChernarusPlus · R5**
 
 Four playable floors beneath the existing terrain. Two 7.5 m terrain openings connect the entrance and the escape shaft to the surface. The location is fixed.
 
@@ -21,7 +21,24 @@ The optional files are in the mod’s `Extras` folder next to `Addons` and `Keys
 | Forest steps | 1743.75 | 7451.25 | Walk north down the steps. Hold a usable vanilla PunchedCard and target the reader on the right. |
 | Shed | 1743.75 | 7488.75 | The wooden door opens normally. The floor hatch is released from below. |
 
-A successful scan ruins the card in hand. The blast door stays open for 10 minutes from full opening. An inside button allows exit without another card. The stairwell between levels 02 and 03 has collapsed. Crouch through the ventilation route behind the radar equipment. From level 04, the escape ladder returns to 01. Use the red release on the landing and climb into the shed. The hatch stays open for 60 seconds from full opening.
+An inside button allows exit without another card. The stairwell between levels 02 and 03 has collapsed. Crouch through the ventilation route behind the radar equipment. From level 04, the escape ladder returns to 01. Use the red release on the landing and climb into the shed.
+
+## Door, hatch and card settings
+
+Start the server once. It creates **Bunker971.json** in the server profile directory specified by `-profiles`. For example, with `-profiles=ServerProfile`, edit `ServerProfile/Bunker971.json`. Stop the server, save your changes and restart it. For a fresh install you can also copy [the example](Bunker971.example.json) into the profile before the first start and rename it `Bunker971.json`. Clients need no settings file.
+
+| Setting | Default | What it controls |
+|---|---:|---|
+| `DoorOpenSeconds` | 600 | How long the main blast door stays open after a card scan or the inside release. |
+| `HatchOpenSeconds` | 60 | How long the escape hatch stays open after using the button on the landing. |
+| `PunchedCardUses` | 1 | Maximum successful scans per pristine card, from 1 to 100. |
+| `ShowRemainingUses` | 1 | With multi-use cards, show the player how many uses remain. Set to 0 to hide the message. |
+
+Use whole seconds from 1 to 86400. Both timers start when the door or hatch finishes opening. Leave enough time to climb out. The shed’s wooden door is manual.
+
+A rejected scan costs nothing. Each successful scan wears the card. The last one leaves it Ruined in the player’s hand. DayZ saves the wear with the card, including across restarts and transfers. A damaged card may have fewer uses. Changing the limit applies the new count to the card’s remaining condition. This setting only affects the Bunker 971 reader.
+
+For a three-minute entrance window and three uses per new card, change `DoorOpenSeconds` to `180` and `PunchedCardUses` to `3`. Check the effective values in the server script log under `[LFB971] DoorOpenSeconds=`. Missing or out-of-range numbers use their individual defaults. A file that cannot be read or parsed leaves all defaults active. The mod leaves your existing file untouched.
 
 ## Optional Central Economy setup
 

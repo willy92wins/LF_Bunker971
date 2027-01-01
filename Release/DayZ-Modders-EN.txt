@@ -2,6 +2,6 @@
 
 We built Bunker 971 for our La Frontera server and wanted other ChernarusPlus owners to be able to run it too. Both the entrance and escape shaft pass through openings in the terrain. All four floors sit underground, so there’s no need to hide the structure under rocks.
 
-The 48-second clip shows the single-use PunchedCard, the same corridor with and without night vision, and the detour around the collapsed stairs. The bunker places itself. The Extras folder includes the location map, floor plan, 31 optional CE loot positions and a card spawn example.
+The 48-second clip shows the default single-use PunchedCard, the same corridor with and without night vision, and the detour around the collapsed stairs. The bunker places itself. The server generates Bunker971.json on first start so you can set both door timers, card uses and player messages. The Extras folder includes the location map, floor plan, 31 optional CE loot positions and a card spawn example.
 
 If you try it on your server, we’d love to hear how you balance access to the cards.

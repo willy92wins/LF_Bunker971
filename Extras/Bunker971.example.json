@@ -1,0 +1,6 @@
+{
+    "DoorOpenSeconds": 600,
+    "HatchOpenSeconds": 60,
+    "PunchedCardUses": 1,
+    "ShowRemainingUses": 1
+}

@@ -1,6 +1,6 @@
 # Refugio 971 · Guía del administrador
 
-**Koman, ChernarusPlus · R4**
+**Koman, ChernarusPlus · R5**
 
 Cuatro plantas enterradas en el terreno de Chernarus. Las dos aberturas miden 7,5 m de lado. El emplazamiento y sus alturas están definidos para Koman.
 
@@ -21,7 +21,24 @@ La carpeta `Extras` del mod está junto a `Addons` y `Keys`. Encontrarás las tr
 | Escaleras en el bosque | 1743,75 | 7451,25 | Baja hacia el norte y usa una PunchedCard en el lector del lado derecho. |
 | Caseta | 1743,75 | 7488,75 | La puerta de madera se abre a mano. La trampilla se acciona desde abajo. |
 
-La tarjeta se queda en la mano en estado Ruined tras una lectura válida. El portón permanece abierto diez minutos desde que termina de abrirse. Un pulsador interior permite salir sin tarjeta. El derrumbe corta la escalera entre las plantas 02 y 03. Pasa agachado por la ventilación tras los equipos de radar. Desde la 04 puedes volver a la 01 por la escalera vertical del pozo. Pulsa el mando rojo del rellano y sube a la caseta. La trampilla se cierra tras 60 segundos abierta.
+Un pulsador interior permite salir sin tarjeta. El derrumbe corta la escalera entre las plantas 02 y 03. Pasa agachado por la ventilación tras los equipos de radar. Desde la 04 puedes volver a la 01 por la escalera vertical del pozo. Pulsa el mando rojo del rellano y sube a la caseta.
+
+## Configurar el portón, la trampilla y la tarjeta
+
+El primer arranque crea **Bunker971.json** en la carpeta de perfiles del servidor indicada por `-profiles`. Con `-profiles=ServerProfile`, por ejemplo, edita `ServerProfile/Bunker971.json`. Para cambiar los valores, detén el servidor, guarda el archivo y vuelve a arrancar. También puedes copiar [el ejemplo](Bunker971.example.json) al perfil antes del primer arranque y renombrarlo a `Bunker971.json`. Los jugadores no necesitan este archivo.
+
+| Ajuste | Por defecto | Qué controla |
+|---|---:|---|
+| `DoorOpenSeconds` | 600 | Segundos que permanece abierto el portón tras usar el lector o el pulsador interior. |
+| `HatchOpenSeconds` | 60 | Segundos que permanece abierta la trampilla tras pulsar el botón del rellano. |
+| `PunchedCardUses` | 1 | Máximo de lecturas válidas de una tarjeta nueva, de 1 a 100. |
+| `ShowRemainingUses` | 1 | Muestra al jugador los usos que le quedan cuando la tarjeta admite varios. Con 0 se oculta el aviso. |
+
+Usa segundos enteros de 1 a 86400. El tiempo empieza cuando el portón o la trampilla termina de abrirse. Deja margen para subir la escalera. La puerta de madera de la caseta es manual.
+
+Las lecturas rechazadas no gastan usos. Cada apertura válida desgasta la tarjeta hasta que queda en la mano en estado Ruined. DayZ guarda el desgaste en la propia tarjeta, incluso al reiniciar o cambiar de dueño. Una tarjeta dañada puede tener menos usos. Si cambias el límite, se aplica a la proporción de salud que le quede. Este ajuste solo afecta al lector del Refugio 971.
+
+Para dejar el portón abierto tres minutos y dar tres usos a cada tarjeta nueva, cambia `DoorOpenSeconds` a `180` y `PunchedCardUses` a `3`. Busca `[LFB971] DoorOpenSeconds=` en el registro de scripts del servidor para ver los valores aplicados. Si falta un número o está fuera de rango, ese ajuste vuelve al valor por defecto. Si el archivo no se puede leer o el JSON está roto, se aplican todos los valores por defecto. El mod conserva el archivo existente.
 
 ## Botín opcional
 

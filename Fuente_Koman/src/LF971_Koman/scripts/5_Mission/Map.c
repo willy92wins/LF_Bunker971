@@ -38,6 +38,7 @@ modded class MissionServer
         if (m_LFB971KomanStarted)
             return;
         m_LFB971KomanStarted = true;
+        LF971_AccessSettings.Load();
         string world;
         g_Game.GetWorldName(world);
         world.ToLower();

@@ -1,3 +1,62 @@
+// Only the server touches the profile. Clients need non-zero hold times to
+// identify the two controlled doors, but never schedule a close or spend uses.
+class LF971_AccessConfig
+{
+    int DoorOpenSeconds = 600;
+    int HatchOpenSeconds = 60;
+    int PunchedCardUses = 1;
+    bool ShowRemainingUses = true;
+}
+
+class LF971_AccessSettings
+{
+    protected static ref LF971_AccessConfig s_Config;
+
+    static LF971_AccessConfig Get()
+    {
+        if (!s_Config)
+            s_Config = new LF971_AccessConfig;
+        return s_Config;
+    }
+
+    protected static int Checked(string field, int value, int maximum, int fallback)
+    {
+        if (value >= 1 && value <= maximum)
+            return value;
+        Print(string.Format("[LFB971] Invalid %1=%2 (expected 1..%3), using %4", field, value, maximum, fallback));
+        return fallback;
+    }
+
+    static void Load()
+    {
+        if (!g_Game.IsServer())
+            return;
+
+        string path = "$profile:Bunker971.json";
+        string error;
+        s_Config = new LF971_AccessConfig;
+        if (FileExist(path))
+        {
+            LF971_AccessConfig loaded = new LF971_AccessConfig;
+            if (JsonFileLoader<LF971_AccessConfig>.LoadFile(path, loaded, error) && loaded)
+            {
+                loaded.DoorOpenSeconds = Checked("DoorOpenSeconds", loaded.DoorOpenSeconds, 86400, s_Config.DoorOpenSeconds);
+                loaded.HatchOpenSeconds = Checked("HatchOpenSeconds", loaded.HatchOpenSeconds, 86400, s_Config.HatchOpenSeconds);
+                loaded.PunchedCardUses = Checked("PunchedCardUses", loaded.PunchedCardUses, 100, s_Config.PunchedCardUses);
+                s_Config = loaded;
+            }
+            else
+                Print(string.Format("[LFB971] Cannot load %1. Using defaults, file left untouched. %2", path, error));
+        }
+        else if (!JsonFileLoader<LF971_AccessConfig>.SaveFile(path, s_Config, error))
+            Print(string.Format("[LFB971] Cannot create %1. Using defaults. %2", path, error));
+        else
+            Print(string.Format("[LFB971] Created %1", path));
+
+        Print(string.Format("[LFB971] DoorOpenSeconds=%1 HatchOpenSeconds=%2 PunchedCardUses=%3 ShowRemainingUses=%4", s_Config.DoorOpenSeconds, s_Config.HatchOpenSeconds, s_Config.PunchedCardUses, s_Config.ShowRemainingUses));
+    }
+}
+
 // 971 / Koman. Door state and collision stay on the native DayZ building.
 // Only the two relevant ZoneHouse subtypes opt in. The shed is an ordinary House.
 modded class LF971_ZoneHouse
@@ -134,7 +193,8 @@ modded class Land_lfb971_exit
 {
     override int LFB971_HoldMs()
     {
-        return 60000;
+        LF971_AccessConfig settings = LF971_AccessSettings.Get();
+        return settings.HatchOpenSeconds * 1000;
     }
 
     override bool LFB971_IsInterior(PlayerBase player)
@@ -152,7 +212,8 @@ modded class Land_lfb971_l01
 {
     override int LFB971_HoldMs()
     {
-        return 600000;
+        LF971_AccessConfig settings = LF971_AccessSettings.Get();
+        return settings.DoorOpenSeconds * 1000;
     }
 
     override bool LFB971_IsInterior(PlayerBase player)
@@ -289,8 +350,20 @@ class Land_lfb971_reader : House
             return;
         if (!m_LFB971Gate.LFB971_OpenByCard())
             return;
-        item.SetHealth(0);
-        Print(string.Format("[LFB971] PunchedCard ruined=%1 t=%2", item.IsDamageDestroyed(), g_Game.GetTime()));
+
+        // Quantize absolute wear to avoid accumulating floating point error.
+        // Health travels with the card through transfers and vanilla saves.
+        LF971_AccessConfig settings = LF971_AccessSettings.Get();
+        int limit = settings.PunchedCardUses;
+        int remaining = Math.Clamp(Math.Round(item.GetHealth01() * limit), 1, limit) - 1;
+        if (remaining == 0)
+            item.SetHealth(0);
+        else
+            item.SetHealth01("", "", (remaining * 1.0) / limit);
+
+        if (settings.ShowRemainingUses && limit > 1)
+            player.MessageStatus(string.Format("Bunker 971 | Card uses left %1/%2", remaining, limit));
+        Print(string.Format("[LFB971] PunchedCard ruined=%1 t=%2 remaining=%3/%4", item.IsDamageDestroyed(), g_Game.GetTime(), remaining, limit));
     }
 }
 

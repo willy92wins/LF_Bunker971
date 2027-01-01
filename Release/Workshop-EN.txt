@@ -1,9 +1,9 @@
 [h1]Bunker 971 | Koman, ChernarusPlus[/h1]
 You can walk right past Bunker 971. The stairs start at ground level in the woods of Koman. Two openings cut into the terrain connect the surface to four underground floors. The armoury lies 17.4 metres down.
 
-Bring a light and a vanilla PunchedCard. A successful scan leaves it Ruined and opens the blast door for ten minutes. A collapsed stairwell blocks the way down. Look for a ventilation duct behind the radar equipment and a second way out from the armoury.
+Bring a light and a vanilla PunchedCard. By default, a successful scan leaves it Ruined and opens the blast door for ten minutes. A collapsed stairwell blocks the way down. Look for a ventilation duct behind the radar equipment and a second way out from the armoury.
 
 [b]For server owners[/b]
-Load Bunker 971 on both client and server. It places itself at Koman. The Extras folder includes a location map, a setup guide, a floor plan, 31 optional loot positions and an example for spawning cards at police locations. If you already run these PBOs in FrontChernarus, load only one copy.
+Load Bunker 971 on both client and server. It places itself at Koman. On first start, the server creates Bunker971.json in its profile folder. Set the blast door and hatch timers, card uses and remaining-use messages there. The Extras folder includes a location map, a setup guide, a floor plan, 31 optional loot positions and an example for spawning cards at police locations. If you already run these PBOs in FrontChernarus, load only one copy.
 
 Built by La Frontera for the DayZ community.
