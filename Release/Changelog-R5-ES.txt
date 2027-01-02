@@ -1,0 +1,10 @@
+Refugio 971 R5 | Acceso configurable
+
+- Los administradores pueden ajustar por separado los tiempos del portón y la trampilla. Cada temporizador empieza cuando termina la apertura.
+- Cada PunchedCard nueva admite de 1 a 100 usos. Solo las lecturas válidas gastan un uso. El desgaste se conserva al reiniciar y la última lectura deja la tarjeta en estado Ruined.
+- Los jugadores pueden ver cuántos usos les quedan en las tarjetas de varios usos. Para ocultar el aviso, cambia ShowRemainingUses a 0.
+- Extras incluye un ejemplo de configuración y las guías actualizadas en español e inglés.
+
+Se mantienen los valores de R4 por defecto. El portón permanece abierto 600 segundos, la trampilla 60 segundos y cada tarjeta sirve una vez.
+
+El primer arranque crea Bunker971.json en la carpeta de perfiles del servidor. Edita el archivo y reinicia el servidor para aplicar los cambios. No hace falta borrar la persistencia ni editar la misión.

@@ -1,0 +1,10 @@
+Bunker 971 R5 | Configurable access
+
+- Server owners can now set separate timers for the blast door and escape hatch. Each timer starts when the door or hatch is fully open.
+- Set 1 to 100 uses per pristine PunchedCard. Only successful scans cost a use. Wear persists across restarts, and the final scan leaves the card Ruined.
+- Players can see how many uses remain on multi-use cards. Set ShowRemainingUses to 0 to hide the message.
+- Added a sample configuration and updated the English and Spanish guides in Extras.
+
+Upgrading from R4? The defaults are unchanged. The blast door stays open for 600 seconds, the hatch for 60 seconds, and each card works once.
+
+The server creates Bunker971.json in its profiles folder on first start. Edit the file and restart the server to apply changes. No wipe or mission edits required.
